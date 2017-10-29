@@ -1,0 +1,11 @@
+*Variables y Constantes*
+
+Variables
+
+En PowerShell, no es necesario declarar las variables antes de utilizarlas, en realidad se declaran cuando se les asigna un valor. Además, las variables deben ir precedidas del símbolo del dólar ($). Por ejemplo, si escribimos lo siguiente:
+> $numero = 5
+habremos creado una variable numérica (llamada $numero) al asignarle el valor '5'. Si por ejemplo ejecutamos lo siguiente:
+> $texto = "Hola SOR"
+estaremos creando una variable que contiene la cadena "Hola SOR".
+PowerShell trabaja de una manera bastante eficiente identificando los tipos de datos asignados a las variables. Respecto a la creación de variables, la única salvedad que hay que tener en cuenta reside en que existen una serie de variables del sistema. Algunas de las que utilizaremos a lo largo del curso son:
+
